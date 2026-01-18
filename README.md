@@ -1,6 +1,6 @@
 # Noter - Modern Note-Taking Application
 
-![Noter Banner](https://via.placeholder.com/1200x300/0a0a0a/16a34a?text=Noter+Modern+Note+Taking+App)
+🔗 **Live Demo**: [https://noter.jayvaliya.me/](https://noter.jayvaliya.me/)
 
 ## 📝 Overview
 
